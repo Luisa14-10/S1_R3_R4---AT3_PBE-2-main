@@ -14,127 +14,6 @@ collection:
       modified: 1774894375591
       sortKey: -1774894375591
       description: ""
-    children:
-      - url: " http://localhost:8080/categorias"
-        name: Criar
-        meta:
-          id: req_28abab7983c94a8fb3163146dcde8f46
-          created: 1774891709563
-          modified: 1774895072890
-          isPrivate: false
-          description: ""
-          sortKey: -1774894378503
-        method: POST
-        body:
-          mimeType: application/json
-          text: |-
-            {
-            	"nome": "Calça jeans" ,
-            	"descricao": "Calça cós baixo jeans"
-            }
-        headers:
-          - name: Content-Type
-            value: application/json
-          - name: User-Agent
-            value: insomnia/12.3.1
-            description: ""
-            disabled: false
-        settings:
-          renderRequestBody: true
-          encodeUrl: true
-          followRedirects: global
-          cookies:
-            send: true
-            store: true
-          rebuildPath: true
-      - url: " http://localhost:8080/categorias"
-        name: selecionar
-        meta:
-          id: req_7819d63f2e8248a9b1bb795a1ddd3dfe
-          created: 1774891993654
-          modified: 1774894379751
-          isPrivate: false
-          description: ""
-          sortKey: -1774894378303
-        method: GET
-        headers:
-          - name: User-Agent
-            value: insomnia/12.3.1
-            description: ""
-            disabled: false
-        settings:
-          renderRequestBody: true
-          encodeUrl: true
-          followRedirects: global
-          cookies:
-            send: true
-            store: true
-          rebuildPath: true
-      - url: localhost:8080/categorias/2
-        name: deletar
-        meta:
-          id: req_e014b484ccf540f2b8309b73ddd6d771
-          created: 1774892034860
-          modified: 1774894378289
-          isPrivate: false
-          description: ""
-          sortKey: -1774894378203
-        method: DELETE
-        parameters:
-          - name: id
-            value: "2"
-            description: ""
-            disabled: false
-        headers:
-          - name: User-Agent
-            value: insomnia/12.3.1
-            description: ""
-            disabled: false
-        settings:
-          renderRequestBody: true
-          encodeUrl: true
-          followRedirects: global
-          cookies:
-            send: true
-            store: true
-          rebuildPath: true
-      - url: " http://localhost:8080/categorias"
-        name: atualizar
-        meta:
-          id: req_56bf8a046d71422ebd264e9d21a5dec8
-          created: 1774894448607
-          modified: 1774894448607
-          isPrivate: false
-          description: ""
-          sortKey: -1774894378353
-        method: PUT
-        body:
-          mimeType: application/json
-          text: |-
-            {
-            	"nome": "Blusas" ,
-            	"descricao": "Blusas tamanho pp"
-            }
-        parameters:
-          - name: id
-            value: "1"
-            description: ""
-            disabled: false
-        headers:
-          - name: Content-Type
-            value: application/json
-          - name: User-Agent
-            value: insomnia/12.3.1
-            description: ""
-            disabled: false
-        settings:
-          renderRequestBody: true
-          encodeUrl: true
-          followRedirects: global
-          cookies:
-            send: true
-            store: true
-          rebuildPath: true
   - name: produto
     meta:
       id: fld_76a590566a494d9e9a21c6f46daea7c8
@@ -142,159 +21,6 @@ collection:
       modified: 1774894392869
       sortKey: -1774894392869
       description: ""
-    children:
-      - url: http://localhost:8080/produtos
-        name: selecionar
-        meta:
-          id: req_f4bf772825154defb6d230effcbe6564
-          created: 1774894420456
-          modified: 1774894786755
-          isPrivate: false
-          description: ""
-          sortKey: -1774894420456
-        method: GET
-        headers:
-          - name: User-Agent
-            value: insomnia/12.3.1
-            description: ""
-            disabled: false
-        settings:
-          renderRequestBody: true
-          encodeUrl: true
-          followRedirects: global
-          cookies:
-            send: true
-            store: true
-          rebuildPath: true
-      - url: http://localhost:8080/produtos
-        name: Criar
-        meta:
-          id: req_31e02f01043d468da2c46b3dfd1f3cbf
-          created: 1774894438789
-          modified: 1774895236507
-          isPrivate: false
-          description: ""
-          sortKey: -1774894420556
-        method: POST
-        body:
-          mimeType: multipart/form-data
-          params:
-            - name: idCategoria
-              value: "3"
-              description: ""
-              disabled: false
-              multiline: false
-              type: text
-            - name: nome
-              value: Calça preta
-              description: ""
-              disabled: false
-            - name: valor
-              value: "120.00"
-              description: ""
-              disabled: false
-            - name: image
-              value: ""
-              description: ""
-              disabled: false
-              fileName: C:\Users\45567392842\Downloads\download (7).jpg
-              type: file
-        headers:
-          - name: Content-Type
-            value: multipart/form-data
-          - name: User-Agent
-            value: insomnia/12.3.1
-            description: ""
-            disabled: false
-        settings:
-          renderRequestBody: true
-          encodeUrl: true
-          followRedirects: global
-          cookies:
-            send: true
-            store: true
-          rebuildPath: true
-      - url: http://localhost:8080/produtos/2
-        name: deletar
-        meta:
-          id: req_95a773bdd80245c28201e881e82d04d7
-          created: 1774894456695
-          modified: 1774894970132
-          isPrivate: false
-          description: ""
-          sortKey: -1774894420756
-        method: DELETE
-        parameters:
-          - name: id
-            value: "2"
-            description: ""
-            disabled: false
-        headers:
-          - name: User-Agent
-            value: insomnia/12.3.1
-            description: ""
-            disabled: false
-        settings:
-          renderRequestBody: true
-          encodeUrl: true
-          followRedirects: global
-          cookies:
-            send: true
-            store: true
-          rebuildPath: true
-      - url: http://localhost:8080/produtos
-        name: atualizar
-        meta:
-          id: req_fafbeeb1056b4631910e8db26fd28c0a
-          created: 1774894843554
-          modified: 1774895314029
-          isPrivate: false
-          description: ""
-          sortKey: -1774894420506
-        method: PUT
-        body:
-          mimeType: multipart/form-data
-          params:
-            - name: idCategoria
-              value: "3"
-              description: ""
-              disabled: false
-              multiline: false
-              type: text
-            - name: nome
-              value: Calça preta
-              description: ""
-              disabled: false
-            - name: valor
-              value: "100.00"
-              description: ""
-              disabled: false
-            - name: image
-              value: ""
-              description: ""
-              disabled: false
-              fileName: C:\Users\45567392842\Downloads\download (7).jpg
-              type: file
-        parameters:
-          - name: id
-            value: "8"
-            description: ""
-            disabled: false
-        headers:
-          - name: Content-Type
-            value: multipart/form-data
-          - name: User-Agent
-            value: insomnia/12.3.1
-            description: ""
-            disabled: false
-        settings:
-          renderRequestBody: true
-          encodeUrl: true
-          followRedirects: global
-          cookies:
-            send: true
-            store: true
-          rebuildPath: true
   - name: Cliente
     meta:
       id: fld_3bbf6e51f2ec4098b0da50a4c92f51bf
@@ -342,7 +68,7 @@ collection:
         meta:
           id: req_efdc8835dd5a42f7984a974bcf50e731
           created: 1775474550334
-          modified: 1775474828294
+          modified: 1775493348814
           isPrivate: false
           description: ""
           sortKey: -1775474550334
@@ -350,6 +76,68 @@ collection:
         headers:
           - name: User-Agent
             value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/clientes
+        name: Atualizar
+        meta:
+          id: req_60c351f444954ae59922b8a3cdee75d7
+          created: 1775492905853
+          modified: 1775493311180
+          isPrivate: false
+          description: ""
+          sortKey: -1775492905853
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "nome": "Luisa",
+              "cpf": "12445678800",
+              "cep": "01001000",
+              "telefones": ["11999999999", "11888888888"]
+            }
+        parameters:
+          - name: id
+            value: "1"
+            description: ""
+            disabled: false
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/clientes/4
+        name: Delete
+        meta:
+          id: req_ea7d0acd10ee4e01ab7af69876c0831f
+          created: 1775492920969
+          modified: 1775493353817
+          isPrivate: false
+          description: ""
+          sortKey: -1775492920969
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
             description: ""
             disabled: false
         settings:

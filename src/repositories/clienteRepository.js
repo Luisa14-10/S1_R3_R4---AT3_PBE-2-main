@@ -36,7 +36,52 @@ const clienteRepository = {
     selecionar: async () => {
         const [rows] = await db.execute("SELECT * FROM clientes");
         return rows;
+    },
+
+    atualizar: async (cliente, endereco, id) => {
+
+    await db.execute(
+        "UPDATE clientes SET Nome=?, Cpf=? WHERE Id=?",
+        [cliente.nome, cliente.cpf, id]
+    );
+
+    await db.execute(
+        `UPDATE enderecos 
+         SET Cep=?, Logradouro=?, Bairro=?, Cidade=?, Estado=? 
+         WHERE IdCliente=?`,
+        [
+            cliente.cep,
+            endereco.logradouro,
+            endereco.bairro,
+            endereco.localidade,
+            endereco.uf,
+            id
+        ]
+    );
+
+    await db.execute(
+        "DELETE FROM telefones WHERE IdCliente=?",
+        [id]
+    );
+
+    for (let tel of cliente.telefones) {
+        await db.execute(
+            "INSERT INTO telefones (IdCliente, Numero) VALUES (?, ?)",
+            [id, tel]
+        );
     }
+
+    return { message: "Cliente atualizado" };
+},
+
+deletar: async (id) => {
+    const [rows] = await db.execute(
+        "DELETE FROM clientes WHERE Id=?",
+        [id]
+    );
+
+    return rows;
+}
 };
 
 export default clienteRepository;

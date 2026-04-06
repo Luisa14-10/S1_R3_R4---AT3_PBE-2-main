@@ -32,7 +32,43 @@ const clienteController = {
         } catch (error) {
             res.status(500).json({ message: error.message });
         }
+    },
+
+    atualizar: async (req, res) => {
+    try {
+        const id = Number(req.query.id);
+        const { nome, cpf, cep, telefones } = req.body;
+
+        const cliente = Cliente.criar({
+            nome,
+            cpf,
+            cep,
+            telefones
+        });
+
+        const endereco = await buscarEnderecoPorCep(cep);
+
+        const result = await clienteRepository.atualizar(cliente, endereco, id);
+
+        res.status(200).json({ result });
+
+    } catch (error) {
+        res.status(500).json({ message: error.message });
     }
+},
+
+deletar: async (req, res) => {
+    try {
+        const id = Number(req.params.id);
+
+        const result = await clienteRepository.deletar(id);
+
+        res.status(200).json({ result });
+
+    } catch (error) {
+        res.status(500).json({ message: error.message });
+    }
+}
 };
 
 export default clienteController;
