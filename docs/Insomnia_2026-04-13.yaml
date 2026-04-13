@@ -34,19 +34,19 @@ collection:
         meta:
           id: req_9a2f2b0bb1614b6196d26ab2796187a1
           created: 1775474535997
-          modified: 1775474720509
+          modified: 1776098727909
           isPrivate: false
           description: ""
           sortKey: -1775474535997
         method: POST
         body:
           mimeType: application/json
-          text: |-
+          text: |
             {
-              "nome": "Ramom",
-              "cpf": "12445678801",
-              "cep": "01001000",
-              "telefones": ["11999999999", "11888888888"]
+              "nome": "Luuisa",
+              "cpf": "12345678900",
+              "cep": "13010000",
+              "telefones": ["19999999999"]
             }
         headers:
           - name: Content-Type
@@ -91,23 +91,23 @@ collection:
         meta:
           id: req_60c351f444954ae59922b8a3cdee75d7
           created: 1775492905853
-          modified: 1775493311180
+          modified: 1776097432159
           isPrivate: false
           description: ""
           sortKey: -1775492905853
         method: PUT
         body:
           mimeType: application/json
-          text: |-
+          text: |
             {
-              "nome": "Luisa",
-              "cpf": "12445678800",
-              "cep": "01001000",
-              "telefones": ["11999999999", "11888888888"]
+              "nome": "Luiza",
+              "cpf": "12345678900",
+              "cep": "13010000",
+              "telefones": ["19999999999"]
             }
         parameters:
           - name: id
-            value: "1"
+            value: "8"
             description: ""
             disabled: false
         headers:
@@ -125,12 +125,12 @@ collection:
             send: true
             store: true
           rebuildPath: true
-      - url: http://localhost:8080/clientes/4
+      - url: http://localhost:8080/clientes/7
         name: Delete
         meta:
           id: req_ea7d0acd10ee4e01ab7af69876c0831f
           created: 1775492920969
-          modified: 1775493353817
+          modified: 1776096276397
           isPrivate: false
           description: ""
           sortKey: -1775492920969
